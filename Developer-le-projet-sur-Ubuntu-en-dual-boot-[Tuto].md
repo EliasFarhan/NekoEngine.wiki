@@ -30,8 +30,6 @@ Allez dans le terminal et lançez:
     pour clang: sudo bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)"
 
 Pour VulkanSDK:
-    NOTE: On peux apparament remplaçer toute cette section avec la commande suivante (j'ai pas testé): apt-get glslang-dev
-
 
     Allez ici: https://vulkan.lunarg.com/sdk/home#linux
     Et téléchargez le "Latest SDK Tarball"
