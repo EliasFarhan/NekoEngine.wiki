@@ -45,7 +45,7 @@ Pour VulkanSDK:
 Après avoir clone le projet:
 
     Lancez CLion et ouvrez le projet en séléctionant "Open" et en séléctionant le dossier NekoEngine
-    Allez dans File->Settings->Toolchain
+    Allez dans File->Settings->Build, Execution, Deployement->Toolchain
     Dans le field c compiler, rajouter clang-9: /usr/bin/clang-9
     Dans le field c++ compiler, rajouter clang++-9: /usr/bin/clang++-9
     Allez dans File->Settings->Editor->Code Style ->C/C++: clickez sur l'icone de l'engrenage->Import Scheme->IntelliJ .... XML. Selectionnez NekoEngine/doc/neko_style.xml et checkez la box "Current scheme"
