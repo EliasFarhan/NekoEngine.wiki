@@ -1,9 +1,11 @@
 ### Configuration de CMAKE
 * Ouvrez le GUI de CMake
-* Cochez le paramètre Neko_Profile
+* Cochez le paramètre **Neko_Profile**
 ![CMake proiler](https://user-images.githubusercontent.com/43808018/78182768-17ebbc00-7467-11ea-8f47-ad6c246500c8.png)
-
-* Cliquez sur Generate et quittez le GUI
+* Cliquez sur **Configure**
+* Décochez le paramètre **BUILD_SHARED_LIBS**
+![wiki](https://user-images.githubusercontent.com/43808018/80417477-1bdbf400-88d6-11ea-8bb7-a250df259479.png)
+* Cliquez sur **Generate** et quittez le GUI
 
 ### Implémentation dans vos fichiers
 * Ajoutez l'include de easy_profiler `<easy/profiler.h>`
