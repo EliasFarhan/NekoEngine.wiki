@@ -29,6 +29,5 @@
 * A "**target**" such as GL_ARRAY_BUFFER: an enum that specifies how the data in the buffer is to be interpreted.
 
 "Binding" a buffer is the act of setting the "target" value so that OpenGL is able to interpret data in the buffer. By default it is 0. This means that the buffer object isn't bound, meaning it cannot be interpreted.
-
-A buffer object can be bound multiple times to different targets but doing so overwrites the previous value of target.
+A buffer object can be bound multiple times to different targets but doing so overwrites the previous value of "target".
 [src: https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBindBuffer.xhtml]
