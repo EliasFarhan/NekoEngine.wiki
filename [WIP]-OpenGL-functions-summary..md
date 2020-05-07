@@ -23,7 +23,7 @@
 * **GL_TRANSFORM_FEEDBACK_BUFFER**: (Note: TODO)
 * **GL_UNIFORM_BUFFER**: (Note: TODO)
 
-**OpenGL buffer objects, binding and their names**: a buffer object is composed of two parts.
+**OpenGL buffer objects, binding and their names**: a buffer object is composed of three parts.
 * A handle (referred to as a "**name**" in khronos documentation) which the user can use to refer to a particular buffer. 
 * A contiguous array in memory that holds the data of the buffer (ex: vertices of a triangle).
 * A "**target**" such as GL_ARRAY_BUFFER: an enum that specifies how the data in the buffer is to be interpreted.
