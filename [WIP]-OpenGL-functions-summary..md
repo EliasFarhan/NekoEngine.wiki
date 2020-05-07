@@ -7,7 +7,7 @@
 
 **glBindVertexArray**(**handle_to_VAO_to_make_current**): Use this to define on what VAO to perform the following function calls.
 
-**glBindBuffer**(**type_of_data_contained_in_buffer**, **handle_to_VBO**): Defines how a particular VAO's VBO's data is to be interpreted by OpenGL:
+**glBindBuffer**(**type_of_data_contained_in_buffer**, **handle_to_VBO**): Defines how a particular VAO's VBO's data is to be interpreted by OpenGL. The current VAO is to be set current via glGenVertexArrays() before call to glBindBuffer().
 * **GL_ARRAY_BUFFER**: Data is a VBO (by value).
 * **GL_ATOMIC_COUNTER_BUFFER**: Data is an atomic counter. (Note: Q: by value or by reference?)
 * **GL_COPY_READ_BUFFER**: Data is a ptr to beginning of data to copy (Note: UNSURE).
