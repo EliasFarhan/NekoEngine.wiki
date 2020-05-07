@@ -39,3 +39,10 @@ A buffer object is scoped to a context, meaning the handle (or "name") generated
 By the end of binding, the buffer object still doesn't contain any data (it's buffer is of length 0) and it can be read from or written to by default (GL_READ_WRITE) and it's drawing mode is GL_STATIC_DRAW(static means the data will not be modified as in the case of per-vertex animations for instance).
 [src: https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBindBuffer.xhtml]
 
+**glBufferData(target_enum_value, new_length_in_bytes_of_buffer, ptr_to_beginning_of_array_of_data_to_be_copied_over_to_the_GPU, enum_defining_how_to_treat_data )**: copies data pointed to by ptr in argument of function over to a temporary storage. Each call to this function overwrites any previous data in the temporary storage.
+
+enum_defining_how_to_treat_data defines how often the data will be written to and read from by the program as to allow OpenGL to optimize the program.
+* STREAM: Set up once, rarely used.
+* STATIC: Set up once, used often.
+* DYNAMIC: Modified multiple times, used often.
+[src: https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBufferData.xhtml]
