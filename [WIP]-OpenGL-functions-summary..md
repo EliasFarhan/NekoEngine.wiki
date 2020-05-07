@@ -46,3 +46,8 @@ enum_defining_how_to_treat_data defines how often the data will be written to an
 * STATIC: Set up once, used often.
 * DYNAMIC: Modified multiple times, used often.
 [src: https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBufferData.xhtml]
+
+**glVertexAttribPointer(i, number_of_components_per_data_structure, how_to_interpret_bytes, some_option_if_using_fixed-poit_data, how_many_bytes_to_skip_when_doing_ptr_arithmetic, ptr_offset_to_beginning_of_data_in_temporary_store)**: Creates a variable accessible in shaders. **"i"** here is the index of the attribute, corresponding to **"location = i" you might see in shader code**.
+4th argument is to be ignored and set to GL_FALSE unless you're working with fixed-point data.
+6th argument refers to the temporary storage set up by glBufferData(). If that argument is >0, it defines how many bytes of data you want to skip before the data read is considered to be part of the attribute you're setting up.
+[src:https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glVertexAttribPointer.xhtml]
