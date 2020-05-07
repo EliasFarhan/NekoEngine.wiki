@@ -22,3 +22,12 @@
 * **GL_TEXTURE_BUFFER**: Data is a texture (by value).
 * **GL_TRANSFORM_FEEDBACK_BUFFER**: (Note: TODO)
 * **GL_UNIFORM_BUFFER**: (Note: TODO)
+
+**OpenGL buffer objects, binding and their names**: a buffer object is composed of two parts.
+* A handle (referred to as a "**name**" in khronos documentation) which the user can use to refer to a particular buffer. 
+* A contiguous array in memory that holds the data of the buffer (ex: vertices of a triangle).
+* A "**target**" such as GL_ARRAY_BUFFER: an enum that specifies how the data in the buffer is to be interpreted.
+
+"Binding" a buffer is the act of setting the "target" value so that OpenGL is able to interpret data in the buffer. By default it is 0. This means that the buffer object isn't bound, meaning it cannot be interpreted.
+A buffer object can be bound multiple times to different targets but doing so overwrites the previous value of target.
+[src: https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glBindBuffer.xhtml]
