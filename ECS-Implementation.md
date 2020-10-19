@@ -1,5 +1,3 @@
-# ECS Implementation
-
 The ECS (Entity Component System) implementation of the Neko Engine is defined by two main classes:
 * Entity Manager (_engine/entity.h_) that has the responsability to know which entity is created and which components it has.
 * Component Manager (_engine/component.h_) that stores the components of a same type and sort of manages them as a System.
