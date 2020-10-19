@@ -66,5 +66,5 @@ class PlayerCharacterManager : public ComponentManager<PlayerCharacter, EntityMa
 {
 //[...] Rest of the code
 ```
-
+4. All good! You can now use your ComponentManager with all the methods listed above!
  
