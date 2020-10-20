@@ -39,3 +39,5 @@ This method load the sprite shader used to render all the Sprites component
 This method will gather the Texture from the TextureManager if they are loaded
 * `void Render()`
 This method will render the Sprite to the current Framebuffer (or the backbuffer) and must be called from the render thread (this can be done by passing the SpriteManager as a RenderCommandInterface to the GraphicsManager or by having a class containing the SpriteManager calling Render on its own Render method). 
+* `void Destroy()`
+This method will free all the Texture from the GPU memory. 
