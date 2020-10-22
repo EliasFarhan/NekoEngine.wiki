@@ -19,3 +19,8 @@ This method is called directly when the server receives all inputs of the next f
 This method is exclusively called by the client to have the lastest game state to render (with extrapolation of inputs).
 ## Creating and Destroying entities with Rollback
 The hardest problem to solve with Rollback is to create and destroy entity. Due to the network delay, there is a time window between the last validated (by the server) frame and the current frame on the client side. It means that creating and destroying entities in this time window must be reverted when going back in time (SimulateToCurrentFrame and ValidateFrame). Creating a new entity is easy to revert, we simply destroy the entity when going back in time and it will be created when simulating again. Destroying an entity is trickier, because we need to save the last validated state of the entity before destroying it to be able to recreating identically when going back in time.
+
+## Player disconnection and end of game
+When a player disconnects, the TCP socket on the server triggers a sf::Socket::Disconnect status, the server sends a winGamePacket with an invalid winner such that every other players can disconnect safely. The server will then exit.
+
+When the server validates that a player has won, it will send a WinGamePacket with the winner PlayerNumber. The server will then exit successfully.
