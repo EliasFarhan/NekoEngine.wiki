@@ -1,11 +1,16 @@
 For the GPR5100 Computer Network module, the goal is to learn to implement network games. For this year, we decided to go with a different approach than simply playing with snapshot interpolation or state synchronization on Unity with Photon, by implementing a whole rollback engine and use it to create a simple game.
+
 ## Simulation vs Network
 To be able to test our networking game in a controlled environment, we created two different communication interface: Simulation and Networking, both with Client and Server. The Simulation interface (used by comp_net_debug) will add packet delay and loss and can get parameterized through the Server window. The Network interface uses TCP and UDP sockets from the SFML API for the network to run on Linux and Windows.
+
 ## Comp Net applications
 * **comp_net_debug** contains both Simulation Server with two Simulation Clients.
 * **comp_net_debug_client** contains two Network Clients.
 * **comp_net_server** contains one Network Server.
 * **comp_net_client** contains one Network Client. 
+### A note on maxPlayerNmb
+The asteroid game has two players playing at once. To be able to play with more, you have to change the value in the _asteroid/game.h_ header (for example to have a 4-player game). For the simulation and network players, if you want 4 players with 4 screens, be sure to modify the Init and Render methods accordingly
+
 ## Rollback Manager
 The RollbackManager class contains most of the game systems to be able to go back in time to resimulate the game state. For the Asteroid game, we created three ComponentManager:
 * PlayerManager
