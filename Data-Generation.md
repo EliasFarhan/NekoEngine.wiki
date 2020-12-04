@@ -1,4 +1,5 @@
-Please compile GenerateToolData in Release mode before anything!
+**Please compile GenerateToolData in Release mode before anything!**
+
 # Meta files
 Each data asset will have a .meta file generated containing at least an uuid. Each data type has its specific json scheme validator in the validator/folder.
 # Data types
