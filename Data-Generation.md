@@ -1,5 +1,15 @@
 **Please compile GenerateToolData in Release mode before anything!**
-
+# Data Tool
+## Basisu
+Basisu is an open source texture compression tool by Binomial LLC. The unpack feature has been modified to export only one KTX file. Basisu can take as input PNG/BMP/TGA/JPG textures and will convert them in the intermediary basisu format. The basisu can then be exported to KTX format with several options depending on the channel count:
+* 1 channel (GL_RED): BC4
+* 2 channels (GL_RG): BC5
+* 3 channels (GL_RGB): BC1, BC7, ETC1
+* 4 channels (GL_RGBA): BC3, BC7, ETC2
+## Validate JSON
+Using valijson and nlohman json parser, Neko's validate_json tool is a simple command line tool taking two arguments (json to be validated path and validator path) and returns 0 if the json file is valid or 1 if is not the case.
+## Image format
+Using stb_image, Neko's image format is a simple command line tool taking one argument: the image path, and printing to stdout a json containing the channel count and the size of the image (pixel width and height).
 # Meta files
 Each data asset will have a .meta file generated containing at least an uuid. Each data type has its specific json scheme validator in the validator/folder.
 # Data types
